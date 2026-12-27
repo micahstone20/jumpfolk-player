@@ -178,5 +178,52 @@
         "doubleJump"
       ]
     }
+  ],
+  "art": [
+    {
+      "id": "starter-pip",
+      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk-player/v1.2.0/characters/Pip.png",
+      "remix": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJzdGFydGVyLXBpcCIsInJldmlzaW9uIjoxLCJuYW1lIjoiUGlwIiwic3RvcnkiOiJQaXAgZHJhd3MgbWFwcyBmb3IgbG9zdCB0cmF2ZWxlcnMsIGJ1dCBnZXRzIGRpc3RyYWN0ZWQgYnkgZXZlcnkgcGF0aCBtYXJrZWQg4oCcZGVhZCBlbmQu4oCdIFRoZSBsaXR0bGUgYmFnIGlzIGZ1bGwgb2YgcGxhY2VzIHRoZSBtYXBzIGZvcmdvdC4iLCJsb29rIjp7ImJvZHkiOiJGb3giLCJjb2xvciI6IiNmOTg1MzYiLCJhY2NlbnQiOiIjMDBhYjk0IiwiZmFjZSI6IkJyaWdodCIsImhhdCI6Ik5vbmUiLCJvdXRmaXQiOiJTY291dCJ9LCJza2lsbHMiOlsiZGFzaCIsImRvdWJsZUp1bXAiLCJtYWduZXQiXX0"
+    },
+    {
+      "id": "starter-jam",
+      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk-player/v1.2.0/characters/Jam.png",
+      "remix": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJzdGFydGVyLWphbSIsInJldmlzaW9uIjoxLCJuYW1lIjoiSmFtIiwic3RvcnkiOiJBIGRvb3JzdG9wIGRvZyB3aG8gZ2V0cyB0aGVyZSBmaXJzdCBhbmQgbGV0cyBldmVyeW9uZSBlbHNlIGdvIGFoZWFkLiBJZiBoaXMgdGFpbCBsb29wIGxpZnRzLCByZWFjaCBiYWNrIGZvciBoaW0uIiwibG9vayI6eyJib2R5IjoiRG9vcnN0b3AiLCJjb2xvciI6IiNmZjU4MjQiLCJhY2NlbnQiOiIjMDBhYjk0IiwiZmFjZSI6IkJvbGQiLCJoYXQiOiJOb25lIiwib3V0Zml0IjoiTm9uZSJ9LCJza2lsbHMiOlsiZGFzaCIsInNoaWVsZCJdfQ"
+    },
+    {
+      "id": "starter-clover",
+      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk-player/v1.2.0/characters/Clover.png",
+      "remix": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJzdGFydGVyLWNsb3ZlciIsInJldmlzaW9uIjoxLCJuYW1lIjoiQ2xvdmVyIiwic3RvcnkiOiJDbG92ZXIgY29sbGVjdHMgc2VlZHMgZnJvbSBmYXJhd2F5IGhpbGxzLiBFdmVyeSB0aW1lIHNoZSBnZXRzIGhvbWVzaWNrIHNoZSBwbGFudHMgYSBsaXR0bGUgZ2FyZGVuLiIsImxvb2siOnsiYm9keSI6IlJhYmJpdCIsImNvbG9yIjoiI2ZmZTliYyIsImFjY2VudCI6IiNmNTcyYWIiLCJmYWNlIjoiQ2hlZXJ5IiwiaGF0IjoiU3Byb3V0Iiwib3V0Zml0IjoiU2NhcmYifSwic2tpbGxzIjpbImRvdWJsZUp1bXAiLCJzaGllbGQiLCJtYWduZXQiXX0"
+    },
+    {
+      "id": "starter-vera",
+      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk-player/v1.2.0/characters/Vera.png",
+      "remix": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJzdGFydGVyLXZlcmEiLCJyZXZpc2lvbiI6MSwibmFtZSI6IlZlcmEiLCJzdG9yeSI6IkEgd2Fsa2luZyBkZXNrIGJlbGwgd2l0aCBhIHBlcmZlY3QgbWVtb3J5IGZvciBleGFjdGx5IG9uZSBzb3VuZC4gQSBxdWlldCByb29tIG1ha2VzIGhlciBpdGNoIHRvIHBlcmZvcm0uIiwibG9vayI6eyJib2R5IjoiQmVsbCIsImNvbG9yIjoiI2ZmYjUyYiIsImFjY2VudCI6IiNmYjRmMzIiLCJmYWNlIjoiV2luayIsImhhdCI6Ik5vbmUiLCJvdXRmaXQiOiJOb25lIn0sInNraWxscyI6WyJtYWduZXQiLCJkYXNoIl19"
+    },
+    {
+      "id": "starter-mochi",
+      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk-player/v1.2.0/characters/Mochi.png",
+      "remix": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJzdGFydGVyLW1vY2hpIiwicmV2aXNpb24iOjEsIm5hbWUiOiJNb2NoaSIsInN0b3J5IjoiQSByb29mdG9wIGFzdHJvbm9tZXIgbG9va2luZyBmb3IgYSBzdGFyIHRoYXQgYmxpbmtzIGJhY2suIE1vY2hpIG5ldmVyIGFkbWl0cyB0byBiZWluZyBhZnJhaWQgb2YgaGVpZ2h0cy4iLCJsb29rIjp7ImJvZHkiOiJDYXQiLCJjb2xvciI6IiM5MTg0ZTkiLCJhY2NlbnQiOiIjZmZiMzJmIiwiZmFjZSI6IkJvbGQiLCJoYXQiOiJHb2dnbGVzIiwib3V0Zml0IjoiQ2FwZSJ9LCJza2lsbHMiOlsiZG91YmxlSnVtcCIsIm1hZ25ldCJdfQ"
+    },
+    {
+      "id": "starter-tullio",
+      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk-player/v1.2.0/characters/Tullio.png",
+      "remix": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJzdGFydGVyLXR1bGxpbyIsInJldmlzaW9uIjoxLCJuYW1lIjoiVHVsbGlvIiwic3RvcnkiOiJBIGRhbmNpbmcgYmxhbmtldCBidWxsIHdobyBjYW4gY2F0Y2ggYWxtb3N0IGFueXRoaW5nLiBXaGVuIGEgZnJpZW5kIG5lZWRzIGEgaGFuZCBoZSBvZmZlcnMgb25lIGNvcm5lciBhbmQgd2FpdHMuIiwibG9vayI6eyJib2R5IjoiQmxhbmtldCIsImNvbG9yIjoiIzM5N2VlNyIsImFjY2VudCI6IiNmYjRmMzIiLCJmYWNlIjoiRHJlYW15IiwiaGF0IjoiTm9uZSIsIm91dGZpdCI6Ik5vbmUifSwic2tpbGxzIjpbInNoaWVsZCIsImRhc2giLCJkb3VibGVKdW1wIl19"
+    },
+    {
+      "id": "starter-wick",
+      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk-player/v1.2.0/characters/Wick.png",
+      "remix": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJzdGFydGVyLXdpY2siLCJyZXZpc2lvbiI6MSwibmFtZSI6IldpY2siLCJzdG9yeSI6IldpY2sgcmVzY3VlcyB0aGUgbGFzdCBnbGltbWVyIG9mIGJ1cm5lZC1vdXQgbGFtcHMuIE9uZSBvZiB0aGVtIGZsaWNrZXJzIGluIHRoZSByaHl0aG0gb2YgYSBrbm9jayBzaGUgaGFzIHdhaXRlZCB5ZWFycyB0byBoZWFyLiIsImxvb2siOnsiYm9keSI6Ik1vdGgiLCJjb2xvciI6IiM2OTYyYmQiLCJhY2NlbnQiOiIjZmZhZDM1IiwiZmFjZSI6IkJyaWdodCIsImhhdCI6Ik5vbmUiLCJvdXRmaXQiOiJOb25lIn0sInNraWxscyI6WyJtYWduZXQiLCJkb3VibGVKdW1wIl19"
+    },
+    {
+      "id": "starter-kelp",
+      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk-player/v1.2.0/characters/Kelp.png",
+      "remix": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJzdGFydGVyLWtlbHAiLCJyZXZpc2lvbiI6MSwibmFtZSI6IktlbHAiLCJzdG9yeSI6IktlbHAgY2FuIGdyb3cgYW55IGxvc3QgcGFydCBiYWNrLiBIZSBrZWVwcyBhIGxpdHRsZSByZWQgc2NhcmYgYmVjYXVzZSBpdOKAmXMgdGhlIG9uZSB0aGluZyBoZSBjb3VsZCBuZXZlciBncm93IHR3aWNlLiIsImxvb2siOnsiYm9keSI6IkF4b2xvdGwiLCJjb2xvciI6IiM1NWRiY2QiLCJhY2NlbnQiOiIjZmY2MjdkIiwiZmFjZSI6IkJyaWdodCIsImhhdCI6Ik5vbmUiLCJvdXRmaXQiOiJTY2FyZiJ9LCJza2lsbHMiOlsiZGFzaCIsInNoaWVsZCIsIm1hZ25ldCJdfQ"
+    },
+    {
+      "id": "starter-crumb",
+      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk-player/v1.2.0/characters/Crumb.png",
+      "remix": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJzdGFydGVyLWNydW1iIiwicmV2aXNpb24iOjEsIm5hbWUiOiJDcnVtYiIsInN0b3J5IjoiQ3J1bWIgY2FycmllcyBhIG9uZS1yb29tIGlubiB1bmRlciBoZXIgY2FwLiBUaGUgbGFzdCBndWVzdCBsZWZ0IGEga2V5IGZvciBhIHNlY29uZCByb29tLiBOb3cgc2hl4oCZcyBsb29raW5nIGZvciBpdHMgZG9vci4iLCJsb29rIjp7ImJvZHkiOiJNdXNocm9vbSIsImNvbG9yIjoiI2YyNTQzMiIsImFjY2VudCI6IiM1ZDk5NDIiLCJmYWNlIjoiQm9sZCIsImhhdCI6Ik5vbmUiLCJvdXRmaXQiOiJOb25lIn0sInNraWxscyI6WyJzaGllbGQiLCJkb3VibGVKdW1wIl19"
+    }
   ]
 }

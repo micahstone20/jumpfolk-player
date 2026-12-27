@@ -1,0 +1,18 @@
+{
+  "format": "jumpfolk-release/1",
+  "license": "CC0-1.0",
+  "profile": "character.jumpfolk.json",
+  "portrait": "character.png",
+  "reference": "reference.png",
+  "sprites": "sprites.png",
+  "renderer": "sdk/jumpfolk.js",
+  "poses": [
+    "idle",
+    "run",
+    "jump",
+    "cheer"
+  ],
+  "columns": 8,
+  "cell": 192,
+  "remix": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJzdGFydGVyLXdpY2siLCJyZXZpc2lvbiI6MSwibmFtZSI6IldpY2siLCJzdG9yeSI6IldpY2sgcmVzY3VlcyB0aGUgbGFzdCBnbGltbWVyIG9mIGJ1cm5lZC1vdXQgbGFtcHMuIE9uZSBvZiB0aGVtIGZsaWNrZXJzIGluIHRoZSByaHl0aG0gb2YgYSBrbm9jayBzaGUgaGFzIHdhaXRlZCB5ZWFycyB0byBoZWFyLiIsImxvb2siOnsiYm9keSI6Ik1vdGgiLCJjb2xvciI6IiM2OTYyYmQiLCJhY2NlbnQiOiIjZmZhZDM1IiwiZmFjZSI6IkJyaWdodCIsImhhdCI6Ik5vbmUiLCJvdXRmaXQiOiJOb25lIn0sInNraWxscyI6WyJtYWduZXQiLCJkb3VibGVKdW1wIl19"
+}
