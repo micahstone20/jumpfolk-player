@@ -1,0 +1,20 @@
+{
+  "format": "jumpfolk/1",
+  "id": "starter-tullio",
+  "revision": 1,
+  "name": "Tullio",
+  "story": "A dancing blanket bull who can catch almost anything. When a friend needs a hand he offers one corner and waits.",
+  "look": {
+    "body": "Blanket",
+    "color": "#397ee7",
+    "accent": "#fb4f32",
+    "face": "Dreamy",
+    "hat": "None",
+    "outfit": "None"
+  },
+  "skills": [
+    "shield",
+    "dash",
+    "doubleJump"
+  ]
+}

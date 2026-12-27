@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Open character · Jumpfolk</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;display:grid;place-items:center;min-height:100svh;background:#f9f8f4;color:#262332;font:16px/1.5 system-ui,sans-serif}
+main{width:min(980px,92%);margin:25px auto}
+article{display:grid;grid-template-columns:1.03fr 1fr;border-radius:26px;background:white;overflow:hidden;border:1px solid #dbd8df}
+section{padding:clamp(20px,4vw,48px);display:grid;gap:20px;align-content:center;min-width:0}
+header,footer,nav,.actions,.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+header,footer{justify-content:space-between;padding:18px 0}
+h1,p{margin:0;overflow-wrap:anywhere}h1{font-size:clamp(2rem,6vw,4.25rem);line-height:1;letter-spacing:-.06em}
+header a{font-size:1.2rem;font-weight:850;text-decoration:none;letter-spacing:-.04em}
+a,button{color:inherit;text-underline-offset:3px}
+button,.btn{cursor:pointer;text-decoration:none;font:inherit;font-size:.94rem;font-weight:700;border:1px solid #dad6e0;background:white;border-radius:12px;padding:11px 14px}
+button[aria-pressed=true],.hot{background:#292539;color:white;border-color:#292539}
+button:hover,.btn:hover{border-color:#292539}
+nav{justify-content:center;gap:5px}nav button{padding:8px 10px}
+.art{padding:22px 10px;background-color:#efedfc;background-image:radial-gradient(#65529922 1.2px,transparent 1.2px);background-size:20px 20px;align-content:center;gap:0}
+canvas{display:block;width:100%;aspect-ratio:1;max-height:54vh;object-fit:contain}
+small,footer,.row{font-size:.91rem;color:#635c6d}small{font-weight:650}.row span{display:flex;align-items:center;gap:7px;font:600 .86rem monospace}
+.row i{width:24px;height:24px;border-radius:50%;box-shadow:inset 0 0 0 1px #0001}
+#story{white-space:pre-line}
+@media(max-width:780px){article{grid-template-columns:1fr}section{gap:15px}.art{padding:5px 6px 16px}canvas{max-height:35vh}nav button{font-size:.85rem;padding:8px}main{margin:0 auto}footer{font-size:.8rem}}
+</style></head>
+<body><main><header><a href="https://jumpfolk-studio.newvideocreator.chatgpt.site/">Jumpfolk Studio</a><a href="LICENSE.txt">CC0 1.0</a></header>
+<article>
+<section class="art"><canvas aria-label="Character pose" width="780" height="780"></canvas><nav aria-label="Choose a pose"></nav></section>
+<section><small id="kind"></small><h1 id="name"></h1><p id="story"></p>
+<div class="row" id="colors"></div>
+<div class="actions"><a id="remix" class="btn hot">Remix in Studio</a><a class="btn" href="character.jumpfolk.json" download>Get source</a></div>
+<div class="actions"><a href="character.png" download>Portrait</a><a href="reference.png" download>Reference</a><a href="sprites.png" download>Sprite sheet</a></div>
+</section></article>
+<footer><span>Open character · use, change and share</span><a href="https://jumpfolk-studio.newvideocreator.chatgpt.site/developers.html">Developer &amp; agent kits</a></footer></main>
+<script src="jumpfolk.js"></script>
+<script src="design.js"></script>
+<script>
+const J=Jumpfolk,hero=J.parse(design),el=id=>document.getElementById(id)
+el('name').textContent=hero.name;document.title=hero.name+' · Open character'
+el('kind').textContent=hero.look.body+' / '+hero.look.face
+el('story').textContent=hero.story;el('story').hidden=!hero.story
+el('remix').href='https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0='+J.code(hero)
+for(const value of [hero.look.color,hero.look.accent]){
+ const s=document.createElement('span'),i=document.createElement('i');i.style.background=value
+ s.append(i,value.toUpperCase());el('colors').append(s)
+}
+let pose='idle'
+const nav=document.querySelector('nav'),ctx=document.querySelector('canvas').getContext('2d')
+for(const key of ['idle','run','jump','cheer']){
+ const b=document.createElement('button');b.textContent=key[0].toUpperCase()+key.slice(1)
+ b.setAttribute('aria-pressed',key===pose)
+ b.onclick=()=>{pose=key;for(const child of nav.children)child.setAttribute('aria-pressed',child===b)}
+ nav.append(b)
+}
+function frame(ms){
+ const t=matchMedia('(prefers-reduced-motion: reduce)').matches?0:ms/1000
+ ctx.clearRect(0,0,780,780)
+ J.draw(ctx,hero,{x:390,y:673-(pose==='jump'?Math.sin(t*2)**2*68:0),time:t,size:690,pose})
+ requestAnimationFrame(frame)
+}
+requestAnimationFrame(frame)
+</script></body></html>

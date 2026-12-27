@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jumpfolk • Bring a character</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:18px;display:grid;place-items:center;min-height:100dvh;font:16px/1.42 system-ui,sans-serif;color:#242334;background:#f6f3ea}
+main{width:min(100%,680px);border:2px solid #242334;border-radius:22px;overflow:hidden;box-shadow:0 4px 0 #242334;background:#fffefa}
+.hero{width:100%;height:clamp(175px,31vh,310px);background-size:cover;background-position:center 71%;display:flex;justify-content:center}.hero canvas{height:100%;max-width:100%;object-fit:contain}
+section{padding:20px;display:grid;gap:13px}h1,h2,p{margin:0}h1{font-size:1.72rem;line-height:1.15}h2{font-size:1.3rem}p,#powers{color:#534d5c}#error{color:#932a11}#error:empty{display:none}#powers{font-weight:bold}button,input,select{font:inherit;padding:10px 13px;background:white;border:1.5px solid #cdc7bc;border-radius:12px;min-width:0;color:inherit}button{font-weight:bold;cursor:pointer}#begin{background:#ff7045;border:2px solid #272436;box-shadow:0 2px 0 #272436}.flex{display:flex;align-items:center;gap:10px;flex-wrap:wrap}select,#share{flex:1}#upload{display:none}#name,#story{overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600}.jf-board.day,.jf-board.wood,.jf-board.night{background-size:cover}
+#studio{background:#ece7ff;color:#29213f}button[hidden]{display:none}#pick{min-width:0}#name,#story,#goal{overflow-wrap:anywhere}
+
+</style><link rel="stylesheet" href="game.css"></head>
+<body><main>
+<div class="hero jf-board"><canvas id="guest" width="460" height="360"></canvas></div>
+<section>
+<h1 id="title"></h1><p id="goal"></p>
+<button id="studio">Bring from Jumpfolk Studio</button>
+<div class="flex"><select id="pick" aria-label="Choose starter"></select><button id="file">Import character</button><input id="upload" type="file" accept=".json,application/json"></div>
+<div class="flex"><input id="share" aria-label="Character code" placeholder="Paste a Jumpfolk code"><button id="load">Use code</button></div>
+<div id="error" role="alert"></div>
+<h2 id="name"></h2><p id="story"></p>
+<div id="powers"></div>
+<button id="begin">Play</button>
+</section></main>
+<script src="sdk/jumpfolk.js"></script>
+<script src="game.js"></script>
+<script src="my-game.js"></script>
+<script src="sdk/player.js"></script></body></html>

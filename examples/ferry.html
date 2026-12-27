@@ -1,0 +1,106 @@
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Ferry</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:#171632;color:#fff5ce;display:grid;place-items:center;font:16px/1.4 system-ui,sans-serif}
+main{width:min(94%,760px);text-align:center;padding:20px 0}h1{font:800 clamp(2em,6vw,3.4em)/1.05 Georgia,serif;letter-spacing:-.04em;margin:10px}
+p{margin:13px auto;color:#dedcf9;overflow-wrap:anywhere}canvas{width:100%;height:auto;display:block;border-radius:23px;border:2px solid #fff5ce;touch-action:manipulation;margin:18px 0 10px;background:#292759}
+button{border-radius:13px;padding:11px 16px;font:700 16px/1.3 system-ui;color:#fff5ce;background:#302e57;border:1.5px solid #716b98;cursor:pointer}
+button:focus-visible{outline:3px solid white;outline-offset:3px}button:active{transform:translateY(2px)}
+#light{background:#ffcf63;color:#201a37;border:2px solid #141026;box-shadow:0 3px 0 #cc8843;min-width:180px}
+.row{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}#result{min-height:1.5em}#who{font-weight:700;color:#fff2c4}
+@media(max-height:770px) and (min-width:720px){main{width:min(94%,660px);padding:8px 0}canvas{margin:12px 0}p{margin:10px auto}}
+</style></head>
+<body><main><h1>Lantern Ferry</h1>
+<p>Three lanterns guide the last ferry home. Light each one when the bead reaches the gold band.</p>
+<div class="row"><button id="bring">Bring my character</button><button id="pick">Starters &amp; files</button></div>
+<canvas width="920" height="485" id="stage" aria-label="Paper boat on a lake with three lanterns and a swinging bead"></canvas>
+<p id="who"></p>
+<div class="row"><button id="light">Light lantern</button><button hidden id="stamp">Save to passport</button></div>
+<p id="result" role="status" aria-live="polite">No time limit. Tap the lake or press Space.</p></main>
+<script src="../sdk/jumpfolk.js"></script>
+<script>
+'use strict'
+const J=Jumpfolk,get=id=>document.getElementById(id),surface=get('stage'),ctx=surface.getContext('2d')
+const rules={game:'Lantern Ferry',role:'Ferry keeper',allowed:['magnet']}
+let player=J.starters[1],active=[],lit=0,started=0,last=-1,bead=0,target=0,width=0
+const result=text=>get('result').textContent=text
+function board(p){
+ if(!p)return
+ player=J.parse(p)
+ const moves=J.resolve(player,rules.allowed)
+ active=moves.active
+ get('who').textContent=player.name+' · Ferry keeper'+(active.length?' · Magnet widens the target':' · Base moves')+(moves.inactive.length?' · '+moves.inactive.map(k=>J.skills[k]).join(', ')+' off':'')
+ lit=0;started=performance.now();get('stamp').hidden=true;get('light').textContent='Light lantern'
+ result('No time limit. Tap the lake or press Space.')
+}
+get('bring').onclick=async()=>{try{board(await J.bring({...rules,initial:player}))}catch(e){result(e.message)}}
+get('pick').onclick=async()=>{try{board(await J.pick({...rules,initial:player}))}catch(e){result(e.message)}}
+get('stamp').onclick=async()=>{
+ try{
+  const saved=await J.stamp({...rules,person:player})
+  if(saved)get('stamp').hidden=true
+  result(saved?'Your visit is in your passport.':'No stamp sent. Your ferry made it home.')
+ }catch(e){result(e.message)}
+}
+function act(){
+ if(lit===3){board(player);return}
+ const now=performance.now()
+ if(now-last<210)return
+ last=now
+ if(Math.abs(bead-target)>width){result('A little closer to the gold. Try again!');return}
+ lit++
+ if(lit<3)result(lit+' of 3 lanterns lit.')
+ else{
+  result('Home safe! All three lanterns are glowing.')
+  get('stamp').hidden=!/^https?:$/.test(location.protocol)
+  get('light').textContent='Play again'
+ }
+}
+get('light').onclick=surface.onclick=act
+document.addEventListener('keydown',e=>{
+ if(e.code==='Space'&&document.activeElement?.tagName!=='BUTTON'&&!e.repeat){
+  e.preventDefault();act()
+ }
+})
+function circle(x,y,r,color){
+ ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.fill()
+}
+function box(x,y,w,h,r,c){
+ ctx.fillStyle=c;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill()
+}
+function frame(now){
+ const t=(now-started)/1000
+ const sky=ctx.createLinearGradient(0,0,0,485)
+ sky.addColorStop(0,'#24214e');sky.addColorStop(.55,'#936998');sky.addColorStop(.56,'#36517a');sky.addColorStop(1,'#222454')
+ ctx.fillStyle=sky;ctx.fillRect(0,0,920,485)
+ for(let i=0;i<52;i++)circle(i*277%920,i*839%247,1.65+Math.sin(t+i),'#fff2c4')
+ circle(722,98,63,'#fff4bb');circle(699,83,55,'#3f3260')
+ for(let i=0;i<47;i++)box((i*71+t*11)%990-60,282+(i*47%204),15+i%7*6,4,2,i%3?'#9697c273':'#eed4ce9b')
+ for(let i=0;i<3;i++){
+  const u=120+i*335,y=117+16*Math.sin(i+t)
+  box(u-2,0,4,y,2,'#211a37')
+  if(i<lit){circle(u,y,83,'#ffdb6524');circle(u,y,63,'#ffdb6547')}
+  box(u-35,y-40,70,80,27,i<lit?'#ffb64f':'#38355e')
+  box(u-20,y-37,40,74,20,i<lit?'#fff598':'#60527b')
+  for(const dy of [-46,36])box(u-24,y+dy,48,10,5,'#271b31')
+ }
+ const x=155+lit*199,y=333+Math.sin(t*2)*6
+ J.draw(ctx,player,{x,y,size:207,time:t,pose:lit===3?'cheer':'idle',shadow:false})
+ ctx.save();ctx.translate(x,y-19);ctx.rotate(.02*Math.sin(t*2))
+ const hull=new Path2D('M-131 -16L-66 51H62L134 -16L1 7Z')
+ ctx.fillStyle='#ffe7c4';ctx.fill(hull);ctx.lineWidth=5;ctx.strokeStyle='#2f2445';ctx.stroke(hull)
+ ctx.fillStyle='#fa8159';ctx.fill(new Path2D('M-63 47L1 7L128 -13L60 48Z'));ctx.restore()
+ if(lit<3){
+  target=[460,633,312][lit];width=active.length?102:72
+  bead=460+328*Math.sin(t*(1.25+.18*lit)-1.55)
+  box(93,407,734,51,26,'#191730')
+  box(target-width,409,2*width,47,16,'#ffba48')
+  circle(bead,432,23,'#312344');circle(bead,432,17,'#fffbec')
+ }
+ requestAnimationFrame(frame)
+}
+board(player);requestAnimationFrame(frame)
+</script></body></html>
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jumpfolk Player"
+  short_description: "Let players bring a character to your 2D game"
+  default_prompt: "Use $jumpfolk-player to add a character picker to my game and test it with two different heroes."

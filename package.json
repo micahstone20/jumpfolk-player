@@ -1,0 +1,21 @@
+{
+  "name": "jumpfolk-player",
+  "version": "1.2.0",
+  "type": "module",
+  "license": "CC0-1.0",
+  "homepage": "https://jumpfolk-studio.newvideocreator.chatgpt.site/developers.html",
+  "repository": "github:micahstone20/jumpfolk-player",
+  "main": "index.mjs",
+  "types": "sdk/jumpfolk.d.ts",
+  "description": "Browser adapter for Jumpfolk v1 player files",
+  "files": [
+    "index.mjs",
+    "sdk/jumpfolk.js",
+    "sdk/jumpfolk.d.ts",
+    "sdk/character.schema.json",
+    "JUMPFOLK-LICENSE.txt"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  }
+}

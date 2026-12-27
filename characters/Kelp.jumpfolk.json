@@ -1,0 +1,20 @@
+{
+  "format": "jumpfolk/1",
+  "id": "starter-kelp",
+  "revision": 1,
+  "name": "Kelp",
+  "story": "Kelp can grow any lost part back. He keeps a little red scarf because it’s the one thing he could never grow twice.",
+  "look": {
+    "body": "Axolotl",
+    "color": "#55dbcd",
+    "accent": "#ff627d",
+    "face": "Bright",
+    "hat": "None",
+    "outfit": "Scarf"
+  },
+  "skills": [
+    "dash",
+    "shield",
+    "magnet"
+  ]
+}

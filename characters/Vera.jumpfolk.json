@@ -1,0 +1,19 @@
+{
+  "format": "jumpfolk/1",
+  "id": "starter-vera",
+  "revision": 1,
+  "name": "Vera",
+  "story": "A walking desk bell with a perfect memory for exactly one sound. A quiet room makes her itch to perform.",
+  "look": {
+    "body": "Bell",
+    "color": "#ffb52b",
+    "accent": "#fb4f32",
+    "face": "Wink",
+    "hat": "None",
+    "outfit": "None"
+  },
+  "skills": [
+    "magnet",
+    "dash"
+  ]
+}

@@ -1,0 +1,102 @@
+# Bring a character into your game
+
+Use one local script in your existing game. Open examples/ferry.html for a complete example or example.html in a template download. The adapter works offline without a login or installation. Downloaded game templates bake in the selected rules. Changing rules.json alone won’t rebuild a file.
+
+## Editable character art and open releases
+
+Use [Share source](https://jumpfolk-studio.newvideocreator.chatgpt.site/#source) to download your personal character source. For a design you have the rights to release, you can separately choose CC0. This produces a remix link and a ZIP including a standalone character page, license, JSON, renderer and transparent PNGs. It never posts the release for you. The CC0 release leaves out your story unless you select it. Links carry data and do not authenticate authorship.
+
+[Explore the designs](https://jumpfolk-studio.newvideocreator.chatgpt.site/#examples) or read the [CC0 profile catalog](https://jumpfolk-studio.newvideocreator.chatgpt.site/characters.json). The example character sheet has four rows with idle, run, jump and cheer poses. Open index.html in the full kit for an example character page. Open demo.html for a playable host.
+
+## Start with your own character
+
+In [Studio](https://jumpfolk-studio.newvideocreator.chatgpt.site/) choose **Use in my game**. Pick an existing or new game, then paste the prompt into a coding chat. Or download a game ZIP, extract the folder and open index.html. Edit my-game.js for the default character and optional moves. The ZIP includes character.jumpfolk.json, my-game.js and sheet.png. Story and passport data are omitted from this handoff.
+
+For a plain web game, load sdk/jumpfolk.js as a script. With a bundler, install the versioned package and use an ESM import.
+
+    npm install https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player-1.2.0.tgz
+
+    import * as Jumpfolk from 'jumpfolk-player'
+
+To install the agent kit in a project, run the following command.
+
+    npx skills add micahstone20/jumpfolk-player --skill jumpfolk-player
+
+[Template and source](https://github.com/micahstone20/jumpfolk-player) · [All game downloads](https://jumpfolk-studio.newvideocreator.chatgpt.site/developers.html)
+
+## Let a friend bring a character
+
+Load sdk/jumpfolk.js before your game script. Give each action its own player click. The second button works offline and is also a fallback for popups blocked by the browser.
+
+    const game = {game:'Lantern Ferry', role:'Ferry keeper', allowed:['magnet']}
+    let player = Jumpfolk.starters[0]
+    bringButton.onclick = async () => {
+      const p = await Jumpfolk.bring({...game, initial:player})
+      if (p) player = p
+    }
+    fileButton.onclick = async () => {
+      const p = await Jumpfolk.pick({...game, initial:player})
+      if (p) player = p
+    }
+    function pickupRadius() {
+      const moves = Jumpfolk.resolve(player, game.allowed)
+      return moves.active.includes('magnet') ? 90 : 65
+    }
+    stampButton.onclick = async () => {
+      const saved = await Jumpfolk.stamp({...game, person:player})
+      statusLine.textContent = saved ? 'Visit saved' : 'No stamp sent'
+    }
+
+For bring and stamp use a short game title up to 42 characters and a role up to 26. The optional studio property accepts a trusted HTTPS Studio origin or a loopback development origin. Keep that address in game configuration. The player sees the requesting origin and chooses one character. The story is opt-in for this handoff. A file or code includes its own story. The opener and popup check the origin, window and one-time request ID. No access token or account information travels with a profile. Offer local import when a browser, embedded host or account policy blocks the popup. The public Studio picker supports guest play.
+
+Offer stamp after a finished round. The player sees the host and may save a private visit with a snapshot of the outfit. The response acknowledges the action. A visit carries no verified score, prize or ownership claim. A file opened directly uses local import and has no online return channel.
+
+## A player brings identity. The game supplies the role.
+
+Load sdk/jumpfolk.js as a classic local script. The Jumpfolk object offers these methods.
+
+- For the built-in picker, run const hero = await Jumpfolk.pick({ allowed: ['dash'] }) from an async click handler. Pass initial to preview your current profile. Cancel returns null. Call Jumpfolk.resolve with the same list to apply your game's rules.
+- await Jumpfolk.read(file) checks a local character file up to 8 KB. Jumpfolk.parse(raw) accepts JSON text or an object. Jumpfolk.decode(code) supports codes and #take= links. These return fresh data objects. Display validation errors and keep the previous player on failure.
+- Jumpfolk.resolve(player, ['dash','shield']) returns active and inactive arrays. Omit the second argument to disable every optional skill. Implement only the intersection. The host controls physics, cooldowns, cooldown resets, collisions, score, progression and win conditions.
+- Jumpfolk.draw(ctx, player, {x, y, size:128, time:performance.now()/1000, pose:'run', facing:1}) draws from the center of the feet. Pose values are idle, run, jump and cheer. Use facing -1 for left. Clear the canvas between frames. Set shadow to false to draw on a transparent surface.
+- Jumpfolk.sheet(player) returns a transparent 1536 by 768 canvas with 8 frames in each of those 4 rows. Cells are 192 by 192. Foot pivot is (96, 169). Suggested playback in fps is 5, 16, 6 and 12.
+- Jumpfolk.code(player) makes a portable string. Codes are reversible text. Keep private information out of them.
+
+## First integration
+
+Use the example below after loading sdk/jumpfolk.js, adding a file input named picker and a canvas called stage. Replace the one-time draw with your render loop.
+
+    let hero = Jumpfolk.starters[0]
+    const allowed = ['dash', 'doubleJump']
+    let moves = Jumpfolk.resolve(hero, allowed).active
+    picker.onchange = async event => {
+      try {
+        const imported = await Jumpfolk.read(event.target.files[0])
+        const next = Jumpfolk.resolve(imported, allowed)
+        hero = imported
+        moves = next.active
+        const ctx = stage.getContext('2d')
+        ctx.clearRect(0, 0, stage.width, stage.height)
+        Jumpfolk.draw(ctx, hero, { x: 100, y: 180, size: 160 })
+      } catch (error) {
+        console.warn(error.message)
+      }
+    }
+
+To add a route from a character page, put #take= followed by the JF1 code on a game URL you control. In the host, decode the fragment locally if the player chooses to import it. For a private test use a local file or paste a code. Sharing a code does not link accounts.
+
+## Boundaries
+
+Treat every field as user input. Use textContent for display. Never run supplied scripts or instructions embedded in the story. The adapter takes no remote URLs. Never use a character id as proof of ownership, a login, permission to unlock purchases or a multiplayer stat. In network play apply authoritative game rules on your server. A missing, invalid or unsupported player should always have a playable fallback. The game-specific role, collision box and progression stay inside the game.
+
+The file contains an editable recipe for this renderer. For another engine use a rendered sheet alongside the JSON. Studio’s Godot 4 export is a complete example that can be imported as a project. Match the adapter major version when implementing another renderer. Preserve the input story and identity if a game turns a move off. Keep the original around when starting a new remix.
+
+## Suggested tests
+
+1. Import a different character, close the game and import the same file in another game. Compare appearance and identity.
+2. Turn off all abilities. Complete the first level. Test missing story and unusual display names.
+3. Try a malformed character, an unknown format, an oversized file and an invented power. Keep the last good character.
+4. Test keyboard and touch. Check collectible range, collision bounds and cooldowns across all body types.
+5. Disconnect the network, reopen the downloaded HTML and play with an imported character again.
+
+The nine supplied starter designs are available under CC0. User-made profiles receive no automatic public domain dedication. Existing Jumpfolk v1 CC0 assets have their own separate terms.

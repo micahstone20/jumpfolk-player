@@ -1,0 +1,19 @@
+{
+  "format": "jumpfolk/1",
+  "id": "starter-crumb",
+  "revision": 1,
+  "name": "Crumb",
+  "story": "Crumb carries a one-room inn under her cap. The last guest left a key for a second room. Now she’s looking for its door.",
+  "look": {
+    "body": "Mushroom",
+    "color": "#f25432",
+    "accent": "#5d9942",
+    "face": "Bold",
+    "hat": "None",
+    "outfit": "None"
+  },
+  "skills": [
+    "shield",
+    "doubleJump"
+  ]
+}

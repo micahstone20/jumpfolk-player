@@ -1,0 +1,182 @@
+{
+  "format": "jumpfolk/1",
+  "license": "CC0-1.0",
+  "adapter": "1.2.0",
+  "profiles": [
+    {
+      "format": "jumpfolk/1",
+      "id": "starter-pip",
+      "revision": 1,
+      "name": "Pip",
+      "story": "Pip draws maps for lost travelers, but gets distracted by every path marked “dead end.” The little bag is full of places the maps forgot.",
+      "look": {
+        "body": "Fox",
+        "color": "#f98536",
+        "accent": "#00ab94",
+        "face": "Bright",
+        "hat": "None",
+        "outfit": "Scout"
+      },
+      "skills": [
+        "dash",
+        "doubleJump",
+        "magnet"
+      ]
+    },
+    {
+      "format": "jumpfolk/1",
+      "id": "starter-jam",
+      "revision": 1,
+      "name": "Jam",
+      "story": "A doorstop dog who gets there first and lets everyone else go ahead. If his tail loop lifts, reach back for him.",
+      "look": {
+        "body": "Doorstop",
+        "color": "#ff5824",
+        "accent": "#00ab94",
+        "face": "Bold",
+        "hat": "None",
+        "outfit": "None"
+      },
+      "skills": [
+        "dash",
+        "shield"
+      ]
+    },
+    {
+      "format": "jumpfolk/1",
+      "id": "starter-clover",
+      "revision": 1,
+      "name": "Clover",
+      "story": "Clover collects seeds from faraway hills. Every time she gets homesick she plants a little garden.",
+      "look": {
+        "body": "Rabbit",
+        "color": "#ffe9bc",
+        "accent": "#f572ab",
+        "face": "Cheery",
+        "hat": "Sprout",
+        "outfit": "Scarf"
+      },
+      "skills": [
+        "doubleJump",
+        "shield",
+        "magnet"
+      ]
+    },
+    {
+      "format": "jumpfolk/1",
+      "id": "starter-vera",
+      "revision": 1,
+      "name": "Vera",
+      "story": "A walking desk bell with a perfect memory for exactly one sound. A quiet room makes her itch to perform.",
+      "look": {
+        "body": "Bell",
+        "color": "#ffb52b",
+        "accent": "#fb4f32",
+        "face": "Wink",
+        "hat": "None",
+        "outfit": "None"
+      },
+      "skills": [
+        "magnet",
+        "dash"
+      ]
+    },
+    {
+      "format": "jumpfolk/1",
+      "id": "starter-mochi",
+      "revision": 1,
+      "name": "Mochi",
+      "story": "A rooftop astronomer looking for a star that blinks back. Mochi never admits to being afraid of heights.",
+      "look": {
+        "body": "Cat",
+        "color": "#9184e9",
+        "accent": "#ffb32f",
+        "face": "Bold",
+        "hat": "Goggles",
+        "outfit": "Cape"
+      },
+      "skills": [
+        "doubleJump",
+        "magnet"
+      ]
+    },
+    {
+      "format": "jumpfolk/1",
+      "id": "starter-tullio",
+      "revision": 1,
+      "name": "Tullio",
+      "story": "A dancing blanket bull who can catch almost anything. When a friend needs a hand he offers one corner and waits.",
+      "look": {
+        "body": "Blanket",
+        "color": "#397ee7",
+        "accent": "#fb4f32",
+        "face": "Dreamy",
+        "hat": "None",
+        "outfit": "None"
+      },
+      "skills": [
+        "shield",
+        "dash",
+        "doubleJump"
+      ]
+    },
+    {
+      "format": "jumpfolk/1",
+      "id": "starter-wick",
+      "revision": 1,
+      "name": "Wick",
+      "story": "Wick rescues the last glimmer of burned-out lamps. One of them flickers in the rhythm of a knock she has waited years to hear.",
+      "look": {
+        "body": "Moth",
+        "color": "#6962bd",
+        "accent": "#ffad35",
+        "face": "Bright",
+        "hat": "None",
+        "outfit": "None"
+      },
+      "skills": [
+        "magnet",
+        "doubleJump"
+      ]
+    },
+    {
+      "format": "jumpfolk/1",
+      "id": "starter-kelp",
+      "revision": 1,
+      "name": "Kelp",
+      "story": "Kelp can grow any lost part back. He keeps a little red scarf because it’s the one thing he could never grow twice.",
+      "look": {
+        "body": "Axolotl",
+        "color": "#55dbcd",
+        "accent": "#ff627d",
+        "face": "Bright",
+        "hat": "None",
+        "outfit": "Scarf"
+      },
+      "skills": [
+        "dash",
+        "shield",
+        "magnet"
+      ]
+    },
+    {
+      "format": "jumpfolk/1",
+      "id": "starter-crumb",
+      "revision": 1,
+      "name": "Crumb",
+      "story": "Crumb carries a one-room inn under her cap. The last guest left a key for a second room. Now she’s looking for its door.",
+      "look": {
+        "body": "Mushroom",
+        "color": "#f25432",
+        "accent": "#5d9942",
+        "face": "Bold",
+        "hat": "None",
+        "outfit": "None"
+      },
+      "skills": [
+        "shield",
+        "doubleJump"
+      ]
+    }
+  ]
+}

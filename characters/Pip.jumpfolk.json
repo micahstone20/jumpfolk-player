@@ -1,0 +1,20 @@
+{
+  "format": "jumpfolk/1",
+  "id": "starter-pip",
+  "revision": 1,
+  "name": "Pip",
+  "story": "Pip draws maps for lost travelers, but gets distracted by every path marked “dead end.” The little bag is full of places the maps forgot.",
+  "look": {
+    "body": "Fox",
+    "color": "#f98536",
+    "accent": "#00ab94",
+    "face": "Bright",
+    "hat": "None",
+    "outfit": "Scout"
+  },
+  "skills": [
+    "dash",
+    "doubleJump",
+    "magnet"
+  ]
+}

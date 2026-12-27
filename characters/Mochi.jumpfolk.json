@@ -1,0 +1,19 @@
+{
+  "format": "jumpfolk/1",
+  "id": "starter-mochi",
+  "revision": 1,
+  "name": "Mochi",
+  "story": "A rooftop astronomer looking for a star that blinks back. Mochi never admits to being afraid of heights.",
+  "look": {
+    "body": "Cat",
+    "color": "#9184e9",
+    "accent": "#ffb32f",
+    "face": "Bold",
+    "hat": "Goggles",
+    "outfit": "Cape"
+  },
+  "skills": [
+    "doubleJump",
+    "magnet"
+  ]
+}

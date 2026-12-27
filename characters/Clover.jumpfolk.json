@@ -1,0 +1,20 @@
+{
+  "format": "jumpfolk/1",
+  "id": "starter-clover",
+  "revision": 1,
+  "name": "Clover",
+  "story": "Clover collects seeds from faraway hills. Every time she gets homesick she plants a little garden.",
+  "look": {
+    "body": "Rabbit",
+    "color": "#ffe9bc",
+    "accent": "#f572ab",
+    "face": "Cheery",
+    "hat": "Sprout",
+    "outfit": "Scarf"
+  },
+  "skills": [
+    "doubleJump",
+    "shield",
+    "magnet"
+  ]
+}

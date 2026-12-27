@@ -1,0 +1,31 @@
+{
+  "name": "jumpfolk-player",
+  "version": "1.2.0",
+  "format": "jumpfolk/1",
+  "browser": "./jumpfolk.js",
+  "types": "./jumpfolk.d.ts",
+  "package": "./jumpfolk-player-1.2.0.tgz",
+  "schema": "./character.schema.json",
+  "guide": "./INTEGRATE.md",
+  "skill": "./jumpfolk-player.zip",
+  "hostExample": "../examples/ferry.html",
+  "skills": [
+    "dash",
+    "doubleJump",
+    "magnet",
+    "shield"
+  ],
+  "fallback": "Jumpfolk.pick",
+  "networkOptional": true,
+  "site": "https://jumpfolk-studio.newvideocreator.chatgpt.site",
+  "makeYourGame": "/#mine",
+  "template": "https://github.com/micahstone20/jumpfolk-player",
+  "developerKit": "./jumpfolk-maker-kit.zip",
+  "agentDiscovery": "/.well-known/agent-skills/index.json",
+  "license": "../LICENSE.txt",
+  "starterCount": 9,
+  "designer": "/",
+  "examples": "/#examples",
+  "shareSource": "/#source",
+  "characters": "../characters.json"
+}
