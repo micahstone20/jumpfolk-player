@@ -6,6 +6,12 @@
 
 Create an animated 2D character and take the editable design with you. Keep a private source copy, release a character under CC0, or give your coding agent a prompt with your exact design already inside. No account is needed.
 
+## Remix Pico
+
+[![Pico changes colors, tries four poses and appears in an example project](examples/Pico.gif)](https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJwaWNvLWRlc2lnbi1kZW1vIiwicmV2aXNpb24iOjEsIm5hbWUiOiJQaWNvIiwic3RvcnkiOiIiLCJsb29rIjp7ImJvZHkiOiJBeG9sb3RsIiwiY29sb3IiOiIjNjdkZmQxIiwiYWNjZW50IjoiI2ZmNjk1YSIsImZhY2UiOiJCcmlnaHQiLCJoYXQiOiJDYXAiLCJvdXRmaXQiOiJTY2FyZiJ9LCJza2lsbHMiOlsiZG91YmxlSnVtcCJdfQ)
+
+[Open this exact design in Studio](https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJwaWNvLWRlc2lnbi1kZW1vIiwicmV2aXNpb24iOjEsIm5hbWUiOiJQaWNvIiwic3RvcnkiOiIiLCJsb29rIjp7ImJvZHkiOiJBeG9sb3RsIiwiY29sb3IiOiIjNjdkZmQxIiwiYWNjZW50IjoiI2ZmNjk1YSIsImZhY2UiOiJCcmlnaHQiLCJoYXQiOiJDYXAiLCJvdXRmaXQiOiJTY2FyZiJ9LCJza2lsbHMiOlsiZG91YmxlSnVtcCJdfQ) or [download its editable file](examples/Pico.jumpfolk.json). This CC0 example is a remix of the axolotl body. Change one thing about Pico and make a new character.
+
 ## For character designers
 
 1. Open [Studio](https://jumpfolk-studio.newvideocreator.chatgpt.site/), give your character a name and choose a body, expression, colors and gear. Write a story if you like.

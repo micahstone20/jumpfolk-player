@@ -1,0 +1,18 @@
+{
+  "format": "jumpfolk/1",
+  "id": "pico-design-demo",
+  "revision": 1,
+  "name": "Pico",
+  "story": "",
+  "look": {
+    "body": "Axolotl",
+    "color": "#67dfd1",
+    "accent": "#ff695a",
+    "face": "Bright",
+    "hat": "Cap",
+    "outfit": "Scarf"
+  },
+  "skills": [
+    "doubleJump"
+  ]
+}
