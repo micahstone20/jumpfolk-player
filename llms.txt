@@ -10,10 +10,10 @@
 
 ## Quick start
 
-- [Embed a player picker](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build) or [use one design](https://jumpfolk-studio.newvideocreator.chatgpt.site/#mine). [Download embed.js](https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js) for local hosting. No account or package manager needed.
+- [Embed a player picker](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build) or [use one design](https://jumpfolk-studio.newvideocreator.chatgpt.site/#mine). Copy the included embed.js next to the HTML page. No account or package manager needed.
 
 ```html
-<script src="https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js" defer></script>
+<script src="./embed.js" defer></script>
 <jumpfolk-player picker></jumpfolk-player>
 ```
 
@@ -38,7 +38,7 @@ Read .character and .active on load. Listen for characterchange and use event.de
 - [Agent skill](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player.zip) can also be installed with `npx skills add micahstone20/jumpfolk-player --skill jumpfolk-player`.
 - [Skill discovery](https://jumpfolk-studio.newvideocreator.chatgpt.site/.well-known/agent-skills/index.json) and [manifest](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/manifest.json)
 - [Local classic script](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk.js), [TypeScript declarations](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk.d.ts), [player schema](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/character.schema.json)
-- [ESM package](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player-1.2.0.tgz) via `npm install https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player-1.2.0.tgz`.
+- [Source and file checksums](https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md). Use the local adapter or embed.js included with the skill.
 - [Lantern Ferry](https://jumpfolk-studio.newvideocreator.chatgpt.site/examples/ferry.html) is a second game with a consent-based picker, local fallback and optional passport stamp.
 - [License and scope](https://jumpfolk-studio.newvideocreator.chatgpt.site/LICENSE.txt) covers the original starter materials. Player-created profiles stay under their creators’ control.
 - [Original Jumpfolk CC0 library](https://jumpfolk.newvideocreator.chatgpt.site) has three more designs in a separate format.

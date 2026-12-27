@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "jumpfolk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Add an animated 2D character or a player picker to your game. Includes nine CC0 characters and an offline example.",
   "author": {
     "name": "Jumpfolk",

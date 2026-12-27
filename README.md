@@ -42,13 +42,15 @@ Start a fresh session and ask the agent to turn a placeholder into an animated p
 
 ## Start from an empty project
 
+[Download the offline starter](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-starter.zip), unzip it and open `index.html`. If you have this repository, you can also create the same project locally with Node 18.3 or newer.
+
 ```sh
-npx https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/create-jumpfolk-1.0.0.tgz my-player --starter Wick
+node skills/jumpfolk-player/scripts/create.mjs my-player --starter Wick
 ```
 
 Open `my-player/index.html` to play a short demo or `my-player/picker.html` to try the character picker. Works offline after download. For your own profile, replace `--starter Wick` with `--file path/to/hero.jumpfolk.json`.
 
-The [generator](skills/jumpfolk-player/scripts/create.mjs) only writes a new directory and omits the character story. It uses Node built-ins. The hosted tarball is self-contained. See [package locations and checksums](agent.json).
+The [generator](skills/jumpfolk-player/scripts/create.mjs) only writes a new directory and omits the character story. It uses Node built-ins. See [package locations and checksums](agent.json).
 
 ## Add a Phaser sprite
 
@@ -64,22 +66,16 @@ The origin is at the feet. Update position and pose from your existing player bo
 
 ## Let players bring a character
 
-Paste these two tags into a web page. There is no install or account step.
+Put [embed.js](embed.js) next to the HTML file and add these two tags.
 
 ```html
-<script src="https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js" defer></script>
+<script src="./embed.js" defer></script>
 <jumpfolk-player picker></jumpfolk-player>
 ```
 
 [Try the picker](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build) to change the allowed skills, copy an AI prompt or download a working example. To use a single design instead, [open My character](https://jumpfolk-studio.newvideocreator.chatgpt.site/#mine) and choose **HTML**. Both previews use this same element.
 
-For offline use, point the script at a local copy of `embed.js`. See [the working example](examples/picker.html) or [the guide](sdk/INTEGRATE.md) to connect `characterchange` to your game loop.
-
-## Remix Pico
-
-[![Pico changes colors, tries four poses and appears in an example project](examples/Pico.gif)](https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJwaWNvLWRlc2lnbi1kZW1vIiwicmV2aXNpb24iOjEsIm5hbWUiOiJQaWNvIiwic3RvcnkiOiIiLCJsb29rIjp7ImJvZHkiOiJBeG9sb3RsIiwiY29sb3IiOiIjNjdkZmQxIiwiYWNjZW50IjoiI2ZmNjk1YSIsImZhY2UiOiJCcmlnaHQiLCJoYXQiOiJDYXAiLCJvdXRmaXQiOiJTY2FyZiJ9LCJza2lsbHMiOlsiZG91YmxlSnVtcCJdfQ)
-
-[Open this exact design in Studio](https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJwaWNvLWRlc2lnbi1kZW1vIiwicmV2aXNpb24iOjEsIm5hbWUiOiJQaWNvIiwic3RvcnkiOiIiLCJsb29rIjp7ImJvZHkiOiJBeG9sb3RsIiwiY29sb3IiOiIjNjdkZmQxIiwiYWNjZW50IjoiI2ZmNjk1YSIsImZhY2UiOiJCcmlnaHQiLCJoYXQiOiJDYXAiLCJvdXRmaXQiOiJTY2FyZiJ9LCJza2lsbHMiOlsiZG91YmxlSnVtcCJdfQ) or [download its editable file](examples/Pico.jumpfolk.json). This CC0 example is a remix of the axolotl body. Change one thing about Pico and make a new character.
+See [the working example](examples/picker.html) or [the guide](sdk/INTEGRATE.md) to connect `characterchange` to your game loop.
 
 ## For character designers
 
@@ -90,14 +86,10 @@ For offline use, point the script at a local copy of `embed.js`. See [the workin
 
 ## For developers
 
-Use [this template](https://github.com/micahstone20/jumpfolk-player/generate), copy [sdk/jumpfolk.js](sdk/jumpfolk.js) locally or install the ESM package.
-
-```sh
-npm install https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player-1.2.0.tgz
-```
+Use [this template](https://github.com/micahstone20/jumpfolk-player/generate), copy [sdk/jumpfolk.js](sdk/jumpfolk.js) locally or import the included ESM entry point.
 
 ```js
-import * as J from 'jumpfolk-player'
+import * as J from './index.mjs'
 const allowed = ['magnet']
 let hero = J.starters[6]
 

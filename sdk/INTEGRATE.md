@@ -2,16 +2,16 @@
 
 ## Let players bring a character
 
-Paste these two tags into a web page. There is no install or account step.
+Put the bundled embed.js next to your HTML page, then add these two tags.
 
 ```html
-<script src="https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js" defer></script>
+<script src="./embed.js" defer></script>
 <jumpfolk-player picker></jumpfolk-player>
 ```
 
 [Try the picker](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build) to change the allowed skills, copy an AI prompt or download a working example. To use a single design instead, [open My character](https://jumpfolk-studio.newvideocreator.chatgpt.site/#mine) and choose **HTML**. Both previews use this same element.
 
-To run offline, save [embed.js](https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js) next to the page and use `src="./embed.js"`. This classic script includes the Canvas SDK. Load it once. Use the adapter alone if you already have a custom UI. The optional element is separate from the v1.2.0 npm package. For TypeScript include [element.d.ts](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/element.d.ts) beside jumpfolk.d.ts in your project.
+Find the file in the developer kit or see the [agent guide](https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md) for pinned source and checksums. This classic script includes the Canvas SDK. Load it once. Use the adapter alone if you already have a custom UI. The optional element is separate from the v1.2.0 npm package. For TypeScript include [element.d.ts](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/element.d.ts) beside jumpfolk.d.ts in your project.
 
 ### Connect the picker to your game
 
@@ -62,11 +62,9 @@ Use [Share source](https://jumpfolk-studio.newvideocreator.chatgpt.site/#source)
 
 In [Studio](https://jumpfolk-studio.newvideocreator.chatgpt.site/) choose **Use in my game**. Choose **AI prompt** to bring the design into a new or existing project. For a playable project choose **Files** and expand **Start from a game example**. Download the ZIP, extract it and open index.html. Edit my-game.js for the default character and optional moves. The ZIP includes character.jumpfolk.json, my-game.js and sheet.png. Story and passport data are omitted from this handoff.
 
-For a plain web game, load sdk/jumpfolk.js as a script. With a bundler, install the versioned package and use an ESM import.
+For a plain web game, load sdk/jumpfolk.js as a script. The full developer kit also includes a local ESM entry point.
 
-    npm install https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player-1.2.0.tgz
-
-    import * as Jumpfolk from 'jumpfolk-player'
+    import * as Jumpfolk from './index.mjs'
 
 To install the agent kit in a project, run the following command.
 

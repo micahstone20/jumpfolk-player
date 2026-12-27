@@ -1,4 +1,5 @@
 {
+  "sample": "https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-starter.zip",
   "skill": "https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md",
   "install": "npx skills add micahstone20/jumpfolk-player --skill jumpfolk-player",
   "skillArchive": "https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player.zip",
@@ -8,8 +9,9 @@
   "starter": "https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/create-jumpfolk-1.0.0.tgz",
   "starterVersion": "1.0.0",
   "sha256": {
+    "sample": "fa4644db2b45b7ef0828b4d79494a94413484c5b4dfaefb8308e27f80a086111",
     "starter": "aacf526ce4d84abf5ff5253a109819242ae0a50a7bc7cf4aa296ca659659e401",
-    "plugin": "0650d427a05eeb1cc33a8d35c1285c66e377ea3b5005eab266294cc56f57e495",
-    "skillArchive": "2cb422c75a5449886a2c3bfec0f6348ba264271d91101c5accab00f8b6516e59"
+    "plugin": "c91ea7fce9cf4cf8cf598ae3ade725a842e4dec39f0e5157bc672333ecb92243",
+    "skillArchive": "3ed2655771b5a621eebe707ff60453cac40d3afe3274a461576c31b19f2b5ae1"
   }
 }
