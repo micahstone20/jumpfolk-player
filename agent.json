@@ -1,7 +1,8 @@
 {
   "sample": "https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-starter.zip",
   "skill": "https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md",
-  "install": "npx skills add micahstone20/jumpfolk-player --skill jumpfolk-player",
+  "prompt": "Replace my placeholder with Wick. Keep my controls and collisions. Let players import their own character and test both in gameplay. Use https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md",
+  "audit": "https://www.skills.sh/micahstone20/jumpfolk-player/jumpfolk-player/security/snyk",
   "skillArchive": "https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player.zip",
   "plugin": "https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-plugin.zip",
   "marketplace": "jumpfolk-tools",

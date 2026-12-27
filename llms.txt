@@ -4,7 +4,7 @@
 
 ## Coding agents
 
-- [One-page integration instructions](https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md) cover an existing game, a player picker, Phaser 4 and a local starter. [Install the project skill or plugin](https://jumpfolk-studio.newvideocreator.chatgpt.site/#install).
+- [One-page integration instructions](https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md) cover an existing game, a player picker, Phaser 4 and a local starter. [Copy a prompt or review plugin options](https://jumpfolk-studio.newvideocreator.chatgpt.site/#install).
 - [Agent packages](https://jumpfolk-studio.newvideocreator.chatgpt.site/agent.json) lists direct install links and SHA-256 digests. The generator creates a new directory and never publishes player data.
 - [Placeholder to animated Phaser sprite](https://jumpfolk-studio.newvideocreator.chatgpt.site/examples/phaser.html) is a working example with movement, jumping and character switching.
 
@@ -35,7 +35,7 @@ Read .character and .active on load. Listen for characterchange and use event.de
 ## Integrate
 
 - [Instructions](https://jumpfolk-studio.newvideocreator.chatgpt.site/AGENTS.md) and [guide](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/INTEGRATE.md) explain a game-owned allowlist, optional public Studio picker, identity, codes and sheets.
-- [Agent skill](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player.zip) can also be installed with `npx skills add micahstone20/jumpfolk-player --skill jumpfolk-player`.
+- [Agent skill](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player.zip) includes a local guide. The [Skills.sh audit](https://www.skills.sh/micahstone20/jumpfolk-player/jumpfolk-player/security/snyk) still flags an earlier guide. Respect installer checks.
 - [Skill discovery](https://jumpfolk-studio.newvideocreator.chatgpt.site/.well-known/agent-skills/index.json) and [manifest](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/manifest.json)
 - [Local classic script](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk.js), [TypeScript declarations](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk.d.ts), [player schema](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/character.schema.json)
 - [Source and file checksums](https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md). Use the local adapter or embed.js included with the skill.

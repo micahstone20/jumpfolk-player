@@ -66,9 +66,7 @@ For a plain web game, load sdk/jumpfolk.js as a script. The full developer kit a
 
     import * as Jumpfolk from './index.mjs'
 
-To install the agent kit in a project, run the following command.
-
-    npx skills add micahstone20/jumpfolk-player --skill jumpfolk-player
+To work with an agent, [copy a prompt](https://jumpfolk-studio.newvideocreator.chatgpt.site/#install) or open the developer kit and use the included local guide in `skills/jumpfolk-player/SKILL.md`.
 
 [Template and source](https://github.com/micahstone20/jumpfolk-player) · [Developer tools](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build)
 

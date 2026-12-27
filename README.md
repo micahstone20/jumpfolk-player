@@ -10,13 +10,11 @@ Turn the placeholder in your 2D game into a playable character. Keep your contro
 
 > Replace the placeholder in my game with Wick. Keep the controls and collisions. Add a character picker and test two different heroes. Use https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md
 
-For repeat use, run this in the project and select your agent.
+For a quick test, [open the offline starter](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-starter.zip) or [download the Phaser project](https://github.com/micahstone20/jumpfolk-player/releases/download/agent-kit-v1.0.1/jumpfolk-phaser-starter.zip).
 
-```sh
-npx skills add micahstone20/jumpfolk-player --skill jumpfolk-player
-```
+[Skills.sh audit](https://www.skills.sh/micahstone20/jumpfolk-player/jumpfolk-player/security/snyk) · The installer flagged instructions for downloading code from Studio. We [replaced them with local files](https://github.com/micahstone20/jumpfolk-player/commit/b015fb5682c5e8bf0dd94defa39efc71a5f0d1de). The public audit still shows the earlier finding. Leave the check enabled.
 
-[Install options](https://jumpfolk-studio.newvideocreator.chatgpt.site/#install) · [Skill ZIP](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player.zip) · [Plugin ZIP](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-plugin.zip) · [Developer kit](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-maker-kit.zip)
+[Agent options](https://jumpfolk-studio.newvideocreator.chatgpt.site/#install) · [Skill ZIP](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player.zip) · [Plugin ZIP](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-plugin.zip) · [Developer kit](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-maker-kit.zip)
 
 <details><summary>Native Codex and Claude Code plugins</summary>
 
