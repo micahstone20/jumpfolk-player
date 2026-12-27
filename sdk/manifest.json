@@ -35,5 +35,13 @@
     "event": "characterchange",
     "allowed": [],
     "preview": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#build"
+  },
+  "agentPackages": "../agent.json",
+  "agentInstructions": "https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md",
+  "phaser": {
+    "helper": "./phaser.js",
+    "example": "../examples/phaser.html",
+    "example3": "../examples/phaser3.html",
+    "tested": ["3.90.0", "4.3.0"]
   }
 }

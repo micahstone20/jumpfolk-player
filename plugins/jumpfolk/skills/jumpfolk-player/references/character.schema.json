@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Jumpfolk portable player v1",
+  "type": "object",
+  "required": [
+    "format",
+    "id",
+    "revision",
+    "name",
+    "look",
+    "skills"
+  ],
+  "properties": {
+    "format": {
+      "const": "jumpfolk/1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000000
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 24,
+      "pattern": "\\S"
+    },
+    "story": {
+      "type": "string",
+      "maxLength": 320
+    },
+    "look": {
+      "type": "object",
+      "required": [
+        "body",
+        "color",
+        "accent",
+        "face",
+        "hat",
+        "outfit"
+      ],
+      "properties": {
+        "body": {
+          "enum": [
+            "Moth",
+            "Axolotl",
+            "Mushroom",
+            "Fox",
+            "Rabbit",
+            "Cat",
+            "Doorstop",
+            "Bell",
+            "Blanket"
+          ]
+        },
+        "face": {
+          "enum": [
+            "Bright",
+            "Cheery",
+            "Wink",
+            "Bold",
+            "Dreamy",
+            "Amazed"
+          ]
+        },
+        "hat": {
+          "enum": [
+            "None",
+            "Goggles",
+            "Sprout",
+            "Cap",
+            "Flower",
+            "Crown"
+          ]
+        },
+        "outfit": {
+          "enum": [
+            "Scout",
+            "Scarf",
+            "Cape",
+            "Bow",
+            "Bag",
+            "None"
+          ]
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$"
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$"
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 3,
+      "items": {
+        "enum": [
+          "dash",
+          "doubleJump",
+          "magnet",
+          "shield"
+        ]
+      }
+    }
+  }
+}

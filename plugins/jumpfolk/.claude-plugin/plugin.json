@@ -1,0 +1,20 @@
+{
+  "name": "jumpfolk",
+  "version": "1.0.0",
+  "description": "Add an animated 2D character or a player picker to your game. Includes nine CC0 characters and an offline example.",
+  "author": {
+    "name": "Jumpfolk",
+    "url": "https://jumpfolk-studio.newvideocreator.chatgpt.site"
+  },
+  "homepage": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#build",
+  "repository": "https://github.com/micahstone20/jumpfolk-player",
+  "license": "CC0-1.0",
+  "keywords": [
+    "game-development",
+    "characters",
+    "sprites",
+    "canvas",
+    "godot",
+    "cc0"
+  ]
+}

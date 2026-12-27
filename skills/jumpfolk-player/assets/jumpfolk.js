@@ -571,4 +571,3 @@ const stamp=opts=>bridge('stamp',opts)
 
 root.Jumpfolk=Object.freeze({version:'1.2.0',format,bring,stamp,pick,parse,code,decode,resolve,read,draw,sheet,starters,kinds,expressions,hats,outfits,skills,colors,accents,poses})
 })(globalThis)
-

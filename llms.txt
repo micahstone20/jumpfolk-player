@@ -2,6 +2,12 @@
 
 > Design an animated open source character. Export editable code, PNG art and sprite sheets, or share a CC0 release with its own remix page. The game designer controls the story, role, mechanics and allowed skills.
 
+## Coding agents
+
+- [One-page integration instructions](https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md) cover an existing game, a player picker, Phaser 4 and a local starter. [Install the project skill or plugin](https://jumpfolk-studio.newvideocreator.chatgpt.site/#install).
+- [Agent packages](https://jumpfolk-studio.newvideocreator.chatgpt.site/agent.json) lists direct install links and SHA-256 digests. The generator creates a new directory and never publishes player data.
+- [Placeholder to animated Phaser sprite](https://jumpfolk-studio.newvideocreator.chatgpt.site/examples/phaser.html) is a working example with movement, jumping and character switching.
+
 ## Quick start
 
 - [Embed a player picker](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build) or [use one design](https://jumpfolk-studio.newvideocreator.chatgpt.site/#mine). [Download embed.js](https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js) for local hosting. No account or package manager needed.

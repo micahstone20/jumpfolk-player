@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "jumpfolk",
+  "version": "1.0.0",
+  "description": "Add an animated 2D character or a player picker to your game. Includes nine CC0 characters and an offline example.",
+  "author": {
+    "name": "Jumpfolk",
+    "url": "https://jumpfolk-studio.newvideocreator.chatgpt.site"
+  },
+  "homepage": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#build",
+  "repository": "https://github.com/micahstone20/jumpfolk-player",
+  "license": "CC0-1.0",
+  "keywords": [
+    "game-development",
+    "characters",
+    "sprites",
+    "canvas",
+    "godot",
+    "cc0"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Jumpfolk",
+        "shortDescription": "Add an animated character to your game",
+        "longDescription": "Replace placeholder art with a playable character, use your own Jumpfolk design or let each player choose an avatar. Try the included game offline.",
+        "developerName": "Jumpfolk",
+        "category": "Developer Tools",
+        "websiteURL": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#build",
+        "defaultPrompt": [
+          "Replace the placeholder in my game with an animated Jumpfolk character.",
+          "Let players bring their own character into my game.",
+          "Create an offline example with Wick so I can try the picker."
+        ],
+        "brandColor": "#FF653D",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

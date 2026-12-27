@@ -40,6 +40,18 @@ function drawHero(ctx, x, y, pose = 'idle') {
 - Picker selections can include a story. Treat every field as untrusted data. Use textContent for labels. Never send private selections to analytics.
 - The local picker needs no network once loaded. Use Jumpfolk.bring from a click for the optional Studio library popup.
 
+## Phaser 3 and 4
+
+[Try Phaser 3.90](https://jumpfolk-studio.newvideocreator.chatgpt.site/examples/phaser3.html), [try Phaser 4.3](https://jumpfolk-studio.newvideocreator.chatgpt.site/examples/phaser.html) or [read the example](https://github.com/micahstone20/jumpfolk-player/blob/main/examples/phaser.html). The example requires a connection to load Phaser from jsDelivr. Your own game can use its local Phaser build. Load sdk/jumpfolk.js, then [sdk/phaser.js](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/phaser.js). During an active scene call:
+
+```js
+const hero = Jumpfolk.starters.find(p => p.name === 'Wick')
+const art = await JumpfolkPhaser.create(scene, hero, {x:240,y:320,size:160})
+art.play('jumpfolk-run', true)
+```
+
+Drive the sprite position from the game's existing player body. The sprite origin is at the feet. Call .play with jumpfolk-idle, jumpfolk-run, jumpfolk-jump or jumpfolk-cheer and ignoreIfPlaying set to true. Destroy the old sprite after a successful switch to release its sheet. This helper uses no global animation keys or character service.
+
 ## Editable character art and open releases
 
 Use [Share source](https://jumpfolk-studio.newvideocreator.chatgpt.site/#source) to download your personal character source. For a design you have the rights to release, you can separately choose CC0. This produces a remix link and a ZIP including a standalone character page, license, JSON, renderer and transparent PNGs. It never posts the release for you. The CC0 release leaves out your story unless you select it. Links carry data and do not authenticate authorship.

@@ -1,0 +1,17 @@
+{
+  "name": "jumpfolk-tools",
+  "owner": {
+    "name": "Jumpfolk"
+  },
+  "metadata": {
+    "description": "Add an animated 2D character or a player picker to your game. Includes nine CC0 characters and an offline example."
+  },
+  "plugins": [
+    {
+      "name": "jumpfolk",
+      "source": "./plugins/jumpfolk",
+      "description": "Add an animated 2D character or a player picker to your game. Includes nine CC0 characters and an offline example.",
+      "version": "1.0.0"
+    }
+  ]
+}

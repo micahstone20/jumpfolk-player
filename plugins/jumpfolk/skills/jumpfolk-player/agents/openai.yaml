@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jumpfolk Player"
+  short_description: "Add an animated hero or character picker to a game"
+  default_prompt: "Use $jumpfolk-player to replace my placeholder with an animated player and test switching characters in my game."

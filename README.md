@@ -1,10 +1,66 @@
-# Jumpfolk Player · Open character kit
+# Jumpfolk · Animated characters for coding agents
 
 [![Jumpfolk Studio character design study](social.jpg)](https://jumpfolk-studio.newvideocreator.chatgpt.site/)
 
-[Design a character](https://jumpfolk-studio.newvideocreator.chatgpt.site/) · [Share source](https://jumpfolk-studio.newvideocreator.chatgpt.site/#source) · [Use in my game](https://jumpfolk-studio.newvideocreator.chatgpt.site/#mine) · [Developer kit](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-maker-kit.zip) · [Agent skill](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player.zip)
+Turn the placeholder in your 2D game into a playable character. Keep your controls and physics. Choose from nine CC0 designs, draw your own in Studio or let players bring theirs.
 
-Create an animated 2D character and take the editable design with you. Keep a private source copy, release a character under CC0, or give your coding agent a prompt with your exact design already inside. No account is needed.
+**[Try Phaser 3](https://jumpfolk-studio.newvideocreator.chatgpt.site/examples/phaser3.html) · [Try Phaser 4](https://jumpfolk-studio.newvideocreator.chatgpt.site/examples/phaser.html)** · [Design a character](https://jumpfolk-studio.newvideocreator.chatgpt.site/) · [Copy a prompt](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build)
+
+## Ask your coding agent
+
+> Replace the placeholder in my game with Wick. Keep the controls and collisions. Add a character picker and test two different heroes. Use https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md
+
+For repeat use, run this in the project and select your agent.
+
+```sh
+npx skills add micahstone20/jumpfolk-player --skill jumpfolk-player
+```
+
+[Install options](https://jumpfolk-studio.newvideocreator.chatgpt.site/#install) · [Skill ZIP](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player.zip) · [Plugin ZIP](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-plugin.zip) · [Developer kit](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-maker-kit.zip)
+
+<details><summary>Native Codex and Claude Code plugins</summary>
+
+Pick one installation method. Both plugins use this repository as the marketplace.
+
+**Codex**
+
+```sh
+codex plugin marketplace add micahstone20/jumpfolk-player
+codex plugin add jumpfolk@jumpfolk-tools
+```
+
+**Claude Code**
+
+```sh
+claude plugin marketplace add micahstone20/jumpfolk-player
+claude plugin install jumpfolk@jumpfolk-tools --scope local
+```
+
+Start a fresh session and ask the agent to turn a placeholder into an animated player. The plugin bundles the skill, local renderer and example project. It does not need an API key, account or external model service of its own.
+
+</details>
+
+## Start from an empty project
+
+```sh
+npx https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/create-jumpfolk-1.0.0.tgz my-player --starter Wick
+```
+
+Open `my-player/index.html` to play a short demo or `my-player/picker.html` to try the character picker. Works offline after download. For your own profile, replace `--starter Wick` with `--file path/to/hero.jumpfolk.json`.
+
+The [generator](skills/jumpfolk-player/scripts/create.mjs) only writes a new directory and omits the character story. It uses Node built-ins. The hosted tarball is self-contained. See [package locations and checksums](agent.json).
+
+## Add a Phaser sprite
+
+Load your existing Phaser 3.90 or 4.3 build, [the browser adapter](sdk/jumpfolk.js) and [the sprite helper](sdk/phaser.js). In an active scene use the following code.
+
+```js
+const hero = Jumpfolk.starters.find(p => p.name === 'Wick')
+const art = await JumpfolkPhaser.create(scene, hero, {x: 220, y: 310, size: 166})
+art.play('jumpfolk-run', true)
+```
+
+The origin is at the feet. Update position and pose from your existing player body. [Working example](examples/phaser.html) · [Integration details](sdk/INTEGRATE.md)
 
 ## Let players bring a character
 
@@ -31,18 +87,6 @@ For offline use, point the script at a local copy of `embed.js`. See [the workin
 2. Use **Export** for a transparent portrait, a reference sheet, animated sprites, editable JSON or the full source.
 3. To open up your work, choose **Share source**, confirm that you have the rights, and explicitly create a CC0 release. Story sharing is optional. The release includes a remix link and a ZIP. Open its index.html for a standalone character page. Host the unzipped files on your own static site when you want to publish. Each link is a snapshot. It does not authenticate the sender.
 4. To use your design in a project, choose **Use in my game**. Paste the generated prompt into your coding tool, download your personalized project or export for Godot.
-
-## For coding agents
-
-Run this command in your project and choose your agent.
-
-```sh
-npx skills add micahstone20/jumpfolk-player --skill jumpfolk-player
-```
-
-Alternatively, unpack the [skill ZIP](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player.zip) into a supported skills folder. The adapter, schema, instructions and a runnable example are included.
-
-> Use $jumpfolk-player to let visitors bring their characters to my game. Keep my controls, collision shape and difficulty. Try a starter, an imported character, no powers, cancel and offline fallback.
 
 ## For developers
 
