@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "jumpfolk",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Add an animated 2D character or a player picker to your game. Includes nine CC0 characters and an offline example.",
   "author": {
     "name": "Jumpfolk",
-    "url": "https://jumpfolk-studio.newvideocreator.chatgpt.site"
+    "url": "https://jumpfolk.dev"
   },
-  "homepage": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#build",
+  "homepage": "https://jumpfolk.dev/#build",
   "repository": "https://github.com/micahstone20/jumpfolk-player",
   "license": "CC0-1.0",
   "keywords": [
@@ -26,7 +26,7 @@
         "longDescription": "Replace placeholder art with a playable character, use your own Jumpfolk design or let each player choose an avatar. Try the included game offline.",
         "developerName": "Jumpfolk",
         "category": "Developer Tools",
-        "websiteURL": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#build",
+        "websiteURL": "https://jumpfolk.dev/#build",
         "defaultPrompt": [
           "Replace the placeholder in my game with an animated Jumpfolk character.",
           "Let players bring their own character into my game.",

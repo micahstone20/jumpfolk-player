@@ -48,7 +48,7 @@ Open picker.html to try the standalone picker. To reuse it, copy embed.js and th
 
 The initial character is embedded as a story-free code in each HTML file so double-clicking works offline. character.jumpfolk.json is an editable copy for import into Studio. A creator-supplied profile has its own rights. The CC0 terms in JUMPFOLK-LICENSE.txt cover Jumpfolk's own assets.
 
-[Design a character](https://jumpfolk-studio.newvideocreator.chatgpt.site/) · [Integration guide](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/INTEGRATE.md)
+[Design a character](https://jumpfolk.dev/) · [Integration guide](https://jumpfolk.dev/sdk/INTEGRATE.md)
 `
  }
  const output=resolve(positionals[0])

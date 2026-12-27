@@ -1,4 +1,4 @@
-Jumpfolk Player 1.2.0
+Jumpfolk Player 1.2.1
 
 The original Jumpfolk materials supplied in this game kit are released under CC0 1.0 Universal. These include the adapter, starter character designs and public profile text, game code, sample games, skill instructions and original scenery. You can use them in commercial games, change them and share them. Credit is welcome and optional.
 

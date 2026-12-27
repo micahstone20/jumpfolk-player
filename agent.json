@@ -1,18 +1,18 @@
 {
-  "sample": "https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-starter.zip",
-  "skill": "https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md",
-  "prompt": "Replace my placeholder with Wick. Keep my controls and collisions. Let players import their own character and test both in gameplay. Use https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md",
+  "sample": "https://jumpfolk.dev/sdk/jumpfolk-starter.zip",
+  "skill": "https://jumpfolk.dev/SKILL.md",
+  "prompt": "Replace my placeholder with Wick. Keep my controls and collisions. Let players import their own character and test both in gameplay. Use https://jumpfolk.dev/SKILL.md",
   "audit": "https://www.skills.sh/micahstone20/jumpfolk-player/jumpfolk-player/security/snyk",
-  "skillArchive": "https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-player.zip",
-  "plugin": "https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-plugin.zip",
+  "skillArchive": "https://jumpfolk.dev/sdk/jumpfolk-player.zip",
+  "plugin": "https://jumpfolk.dev/sdk/jumpfolk-plugin.zip",
   "marketplace": "jumpfolk-tools",
   "repository": "https://github.com/micahstone20/jumpfolk-player",
-  "starter": "https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/create-jumpfolk-1.0.0.tgz",
-  "starterVersion": "1.0.0",
+  "starter": "https://jumpfolk.dev/sdk/create-jumpfolk-1.0.1.tgz",
+  "starterVersion": "1.0.1",
   "sha256": {
-    "sample": "fa4644db2b45b7ef0828b4d79494a94413484c5b4dfaefb8308e27f80a086111",
-    "starter": "aacf526ce4d84abf5ff5253a109819242ae0a50a7bc7cf4aa296ca659659e401",
-    "plugin": "c91ea7fce9cf4cf8cf598ae3ade725a842e4dec39f0e5157bc672333ecb92243",
-    "skillArchive": "3ed2655771b5a621eebe707ff60453cac40d3afe3274a461576c31b19f2b5ae1"
+    "sample": "f7d6b386d854735c55740fba700a30bf7993b1d812edca8efcd4bf36b3999c03",
+    "starter": "6198f91d4f4f668417143a94b2979b1cad08b1ff6c5b1af5225e765ac789293d",
+    "plugin": "fdb358b098065e749493ea793a7f36a0f36beaed5da62fd5905594df8b3ad84b",
+    "skillArchive": "7a7e4d5927937968c85a3d0c94b6812623fd60ec4a0e2895f9b5faf9dd699639"
   }
 }

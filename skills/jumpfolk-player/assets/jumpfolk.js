@@ -536,7 +536,7 @@ function pick({allowed=[],initial=starters[0]}={}){
 }
 
 
-const studioOrigin='https://jumpfolk-studio.newvideocreator.chatgpt.site'
+const studioOrigin='https://jumpfolk.dev'
 function bridge(mode,{allowed=[],initial=starters[0],person,studio=studioOrigin,game='A new game',role='Player'}={}){
  const origin=new URL(studio).origin
  if(!/^https:/.test(origin)&&!/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin))bad('Use a secure studio address.')
@@ -569,5 +569,5 @@ const bring=opts=>bridge('bring',opts)
 const stamp=opts=>bridge('stamp',opts)
 
 
-root.Jumpfolk=Object.freeze({version:'1.2.0',format,bring,stamp,pick,parse,code,decode,resolve,read,draw,sheet,starters,kinds,expressions,hats,outfits,skills,colors,accents,poses})
+root.Jumpfolk=Object.freeze({version:'1.2.1',format,bring,stamp,pick,parse,code,decode,resolve,read,draw,sheet,starters,kinds,expressions,hats,outfits,skills,colors,accents,poses})
 })(globalThis)

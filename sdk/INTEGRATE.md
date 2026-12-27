@@ -9,9 +9,9 @@ Put the bundled embed.js next to your HTML page, then add these two tags.
 <jumpfolk-player picker></jumpfolk-player>
 ```
 
-[Try the picker](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build) to change the allowed skills, copy an AI prompt or download a working example. To use a single design instead, [open My character](https://jumpfolk-studio.newvideocreator.chatgpt.site/#mine) and choose **HTML**. Both previews use this same element.
+[Try the picker](https://jumpfolk.dev/#build) to change the allowed skills, copy an AI prompt or download a working example. To use a single design instead, [open My character](https://jumpfolk.dev/#mine) and choose **HTML**. Both previews use this same element.
 
-Find the file in the developer kit or see the [agent guide](https://jumpfolk-studio.newvideocreator.chatgpt.site/SKILL.md) for pinned source and checksums. This classic script includes the Canvas SDK. Load it once. Use the adapter alone if you already have a custom UI. The optional element is separate from the v1.2.0 npm package. For TypeScript include [element.d.ts](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/element.d.ts) beside jumpfolk.d.ts in your project.
+Find the file in the developer kit or see the [agent guide](https://jumpfolk.dev/SKILL.md) for pinned source and checksums. This classic script includes the Canvas SDK. Load it once. Use the adapter alone if you already have a custom UI. The optional element is separate from the v1.2.1 npm package. For TypeScript include [element.d.ts](https://jumpfolk.dev/sdk/element.d.ts) beside jumpfolk.d.ts in your project.
 
 ### Connect the picker to your game
 
@@ -42,7 +42,7 @@ function drawHero(ctx, x, y, pose = 'idle') {
 
 ## Phaser 3 and 4
 
-[Try Phaser 3.90](https://jumpfolk-studio.newvideocreator.chatgpt.site/examples/phaser3.html), [try Phaser 4.3](https://jumpfolk-studio.newvideocreator.chatgpt.site/examples/phaser.html) or [read the example](https://github.com/micahstone20/jumpfolk-player/blob/main/examples/phaser.html). The example requires a connection to load Phaser from jsDelivr. Your own game can use its local Phaser build. Load sdk/jumpfolk.js, then [sdk/phaser.js](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/phaser.js). During an active scene call:
+[Try Phaser 3.90](https://jumpfolk.dev/examples/phaser3.html), [try Phaser 4.3](https://jumpfolk.dev/examples/phaser.html) or [read the example](https://github.com/micahstone20/jumpfolk-player/blob/main/examples/phaser.html). The example requires a connection to load Phaser from jsDelivr. Your own game can use its local Phaser build. Load sdk/jumpfolk.js, then [sdk/phaser.js](https://jumpfolk.dev/sdk/phaser.js). During an active scene call:
 
 ```js
 const hero = Jumpfolk.starters.find(p => p.name === 'Wick')
@@ -54,21 +54,21 @@ Drive the sprite position from the game's existing player body. The sprite origi
 
 ## Editable character art and open releases
 
-Use [Share source](https://jumpfolk-studio.newvideocreator.chatgpt.site/#source) to download your personal character source. For a design you have the rights to release, you can separately choose CC0. This produces a remix link and a ZIP including a standalone character page, license, JSON, renderer and transparent PNGs. It never posts the release for you. The CC0 release leaves out your story unless you select it. Links carry data and do not authenticate authorship.
+Use [Share source](https://jumpfolk.dev/#source) to download your personal character source. For a design you have the rights to release, you can separately choose CC0. This produces a remix link and a ZIP including a standalone character page, license, JSON, renderer and transparent PNGs. It never posts the release for you. The CC0 release leaves out your story unless you select it. Links carry data and do not authenticate authorship.
 
-[Explore the designs](https://jumpfolk-studio.newvideocreator.chatgpt.site/#examples) or read the [CC0 profile catalog](https://jumpfolk-studio.newvideocreator.chatgpt.site/characters.json). The example character sheet has four rows with idle, run, jump and cheer poses. Open index.html in the full kit for an example character page. Open demo.html for a playable host.
+[Explore the designs](https://jumpfolk.dev/#examples) or read the [CC0 profile catalog](https://jumpfolk.dev/characters.json). The example character sheet has four rows with idle, run, jump and cheer poses. Open index.html in the full kit for an example character page. Open demo.html for a playable host.
 
 ## Start with your own character
 
-In [Studio](https://jumpfolk-studio.newvideocreator.chatgpt.site/) choose **Use in my game**. Choose **AI prompt** to bring the design into a new or existing project. For a playable project choose **Files** and expand **Start from a game example**. Download the ZIP, extract it and open index.html. Edit my-game.js for the default character and optional moves. The ZIP includes character.jumpfolk.json, my-game.js and sheet.png. Story and passport data are omitted from this handoff.
+In [Studio](https://jumpfolk.dev/) choose **Use in my game**. Choose **AI prompt** to bring the design into a new or existing project. For a playable project choose **Files** and expand **Start from a game example**. Download the ZIP, extract it and open index.html. Edit my-game.js for the default character and optional moves. The ZIP includes character.jumpfolk.json, my-game.js and sheet.png. Story and passport data are omitted from this handoff.
 
 For a plain web game, load sdk/jumpfolk.js as a script. The full developer kit also includes a local ESM entry point.
 
     import * as Jumpfolk from './index.mjs'
 
-To work with an agent, [copy a prompt](https://jumpfolk-studio.newvideocreator.chatgpt.site/#install) or open the developer kit and use the included local guide in `skills/jumpfolk-player/SKILL.md`.
+To work with an agent, [copy a prompt](https://jumpfolk.dev/#install) or open the developer kit and use the included local guide in `skills/jumpfolk-player/SKILL.md`.
 
-[Template and source](https://github.com/micahstone20/jumpfolk-player) · [Developer tools](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build)
+[Template and source](https://github.com/micahstone20/jumpfolk-player) · [Developer tools](https://jumpfolk.dev/#build)
 
 ## Let a friend bring a character
 

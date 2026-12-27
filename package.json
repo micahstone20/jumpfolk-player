@@ -1,9 +1,9 @@
 {
   "name": "jumpfolk-player",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "type": "module",
   "license": "CC0-1.0",
-  "homepage": "https://jumpfolk-studio.newvideocreator.chatgpt.site/developers.html",
+  "homepage": "https://jumpfolk.dev/developers.html",
   "repository": "github:micahstone20/jumpfolk-player",
   "main": "index.mjs",
   "types": "sdk/jumpfolk.d.ts",

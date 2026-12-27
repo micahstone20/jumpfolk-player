@@ -19,7 +19,7 @@ export interface Player {
 }
 export interface Picker {initial?:Player;allowed?:Skill[]}
 export interface Game extends Picker {game:string;role?:string;studio?:string}
-export const version:'1.2.0'
+export const version:'1.2.1'
 export const format:'jumpfolk/1'
 export const starters:Player[]
 export const kinds:Player['look']['body'][]
