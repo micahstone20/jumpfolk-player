@@ -6,6 +6,19 @@
 
 Create an animated 2D character and take the editable design with you. Keep a private source copy, release a character under CC0, or give your coding agent a prompt with your exact design already inside. No account is needed.
 
+## Let players bring a character
+
+Paste these two tags into a web page. There is no install or account step.
+
+```html
+<script src="https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js" defer></script>
+<jumpfolk-player picker></jumpfolk-player>
+```
+
+[Try the picker](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build) to change the allowed skills, copy an AI prompt or download a working example. To use a single design instead, [open My character](https://jumpfolk-studio.newvideocreator.chatgpt.site/#mine) and choose **HTML**. Both previews use this same element.
+
+For offline use, point the script at a local copy of `embed.js`. See [the working example](examples/picker.html) or [the guide](sdk/INTEGRATE.md) to connect `characterchange` to your game loop.
+
 ## Remix Pico
 
 [![Pico changes colors, tries four poses and appears in an example project](examples/Pico.gif)](https://jumpfolk-studio.newvideocreator.chatgpt.site/#cc0=JF1.eyJmb3JtYXQiOiJqdW1wZm9say8xIiwiaWQiOiJwaWNvLWRlc2lnbi1kZW1vIiwicmV2aXNpb24iOjEsIm5hbWUiOiJQaWNvIiwic3RvcnkiOiIiLCJsb29rIjp7ImJvZHkiOiJBeG9sb3RsIiwiY29sb3IiOiIjNjdkZmQxIiwiYWNjZW50IjoiI2ZmNjk1YSIsImZhY2UiOiJCcmlnaHQiLCJoYXQiOiJDYXAiLCJvdXRmaXQiOiJTY2FyZiJ9LCJza2lsbHMiOlsiZG91YmxlSnVtcCJdfQ)
@@ -44,6 +57,11 @@ import * as J from 'jumpfolk-player'
 const allowed = ['magnet']
 let hero = J.starters[6]
 
+const bringButton = document.createElement('button')
+const fileButton = document.createElement('button')
+bringButton.textContent = 'Open Studio'
+fileButton.textContent = 'Load character'
+document.body.append(bringButton, fileButton)
 bringButton.onclick = async () => {
   hero = await J.bring({ game: 'My game', role: 'Courier', initial: hero, allowed }) ?? hero
 }
@@ -74,6 +92,10 @@ The game implements the moves. Keep a route with no skills. Treat imported names
 | test.mjs | Run `node test.mjs` with Node 22.13+ to check profiles, rules and demos |
 
 The [developer ZIP](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/jumpfolk-maker-kit.zip) adds offline Studio and four self-contained examples. [Examples](https://jumpfolk-studio.newvideocreator.chatgpt.site/#examples) show the same design in motion under different rules. [Manifest](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/manifest.json) · [Agent guide](llms.txt) · [Schema](sdk/character.schema.json) · [Earlier CC0 models](https://github.com/micahstone20/jumpfolk)
+
+## Show us what you made
+
+If you built an original project using someone else’s character, [share the public project link](https://jumpfolk-studio.newvideocreator.chatgpt.site/#report). This is optional. The player does not report usage.
 
 ## Terms
 

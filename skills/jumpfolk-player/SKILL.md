@@ -9,7 +9,9 @@ When given a JF1 code or .jumpfolk.json file, use that exact player as the defau
 
 Find the player selection point, main render loop and collision geometry. Keep the game's genre, controls and progression. Let the maker decide whether the visitor is a lead, companion or cameo.
 
-For browser games, copy [the local adapter](assets/jumpfolk.js) into the project and load it as a classic script. [Lantern Ferry](assets/ferry.html) runs next to the adapter. Use [the integration guide](references/INTEGRATE.md) for the optional hosted picker, offline files and sheet details. Consult [the schema](references/character.schema.json) for a new parser.
+For a drop-in web player picker, use [embed.js](assets/embed.js) as a classic deferred script and add `<jumpfolk-player picker></jumpfolk-player>`. It includes the adapter. Read .character and .active on load. Listen for characterchange with detail.character and detail.active. Use an allowed attribute only for moves implemented by this game. The default allows no extra moves. Never submit usage reports or player data automatically.
+
+For custom browser interfaces, copy [the local adapter](assets/jumpfolk.js) into the project and load it as a classic script. [Lantern Ferry](assets/ferry.html) runs next to the adapter. Use [the integration guide](references/INTEGRATE.md) for the optional hosted picker, offline files and sheet details. Consult [the schema](references/character.schema.json) for a new parser.
 
 - Offer a working starter before import. Call Jumpfolk.pick in a player click for files or codes. Offer Jumpfolk.bring on supported websites from a user gesture. Keep the previous player on cancel or failure.
 - Derive moves with Jumpfolk.resolve(player, allowed). The game supplies every physics value. Keep an ordinary path with no abilities. Animate Jumpfolk.draw with a foot pivot. Preserve profile data across game-specific restrictions.

@@ -27,5 +27,13 @@
   "designer": "https://jumpfolk-studio.newvideocreator.chatgpt.site/",
   "examples": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#examples",
   "shareSource": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#source",
-  "characters": "../characters.json"
+  "characters": "../characters.json",
+  "element": {
+    "script": "https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js",
+    "tag": "jumpfolk-player",
+    "picker": "<jumpfolk-player picker></jumpfolk-player>",
+    "event": "characterchange",
+    "allowed": [],
+    "preview": "https://jumpfolk-studio.newvideocreator.chatgpt.site/#build"
+  }
 }

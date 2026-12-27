@@ -1,6 +1,44 @@
 # Bring a character into your game
 
-Use one local script in your existing game. Open examples/ferry.html for a complete example or example.html in a template download. The adapter works offline without a login or installation. Downloaded game templates bake in the selected rules. Changing rules.json alone won’t rebuild a file.
+## Let players bring a character
+
+Paste these two tags into a web page. There is no install or account step.
+
+```html
+<script src="https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js" defer></script>
+<jumpfolk-player picker></jumpfolk-player>
+```
+
+[Try the picker](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build) to change the allowed skills, copy an AI prompt or download a working example. To use a single design instead, [open My character](https://jumpfolk-studio.newvideocreator.chatgpt.site/#mine) and choose **HTML**. Both previews use this same element.
+
+To run offline, save [embed.js](https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js) next to the page and use `src="./embed.js"`. This classic script includes the Canvas SDK. Load it once. Use the adapter alone if you already have a custom UI. The optional element is separate from the v1.2.0 npm package. For TypeScript include [element.d.ts](https://jumpfolk-studio.newvideocreator.chatgpt.site/sdk/element.d.ts) beside jumpfolk.d.ts in your project.
+
+### Connect the picker to your game
+
+The default picker starts with Pip. A player may select an example, a file or a Jumpfolk code. Cancel keeps the current character. Add `allowed="dash doubleJump"` to enable those moves for compatible characters. The default is no extra moves. The game implements movement, cooldowns, progress and collision.
+
+Run this after the page loads. Read the initial player before listening for changes.
+
+```js
+const player = document.querySelector('jumpfolk-player')
+let hero = player.character
+let moves = player.active
+player.addEventListener('characterchange', ({detail}) => {
+  hero = detail.character
+  moves = detail.active
+})
+
+// Call from your game loop with a 2D context and the character's feet.
+function drawHero(ctx, x, y, pose = 'idle') {
+  Jumpfolk.draw(ctx, hero, {x, y, size:112, pose, time:performance.now()/1000})
+}
+```
+
+- `picker` shows the Choose character button. Without it the element just displays the character.
+- `code` sets an initial JF1 character. `size` is the display width in pixels. `pose` accepts idle, run, jump or cheer.
+- `characterchange` supplies `{character, active, inactive}` after a local choice. Read fresh properties if you change the allowed list yourself.
+- Picker selections can include a story. Treat every field as untrusted data. Use textContent for labels. Never send private selections to analytics.
+- The local picker needs no network once loaded. Use Jumpfolk.bring from a click for the optional Studio library popup.
 
 ## Editable character art and open releases
 
@@ -10,7 +48,7 @@ Use [Share source](https://jumpfolk-studio.newvideocreator.chatgpt.site/#source)
 
 ## Start with your own character
 
-In [Studio](https://jumpfolk-studio.newvideocreator.chatgpt.site/) choose **Use in my game**. Pick an existing or new game, then paste the prompt into a coding chat. Or download a game ZIP, extract the folder and open index.html. Edit my-game.js for the default character and optional moves. The ZIP includes character.jumpfolk.json, my-game.js and sheet.png. Story and passport data are omitted from this handoff.
+In [Studio](https://jumpfolk-studio.newvideocreator.chatgpt.site/) choose **Use in my game**. Choose **AI prompt** to bring the design into a new or existing project. For a playable project choose **Files** and expand **Start from a game example**. Download the ZIP, extract it and open index.html. Edit my-game.js for the default character and optional moves. The ZIP includes character.jumpfolk.json, my-game.js and sheet.png. Story and passport data are omitted from this handoff.
 
 For a plain web game, load sdk/jumpfolk.js as a script. With a bundler, install the versioned package and use an ESM import.
 
@@ -22,7 +60,7 @@ To install the agent kit in a project, run the following command.
 
     npx skills add micahstone20/jumpfolk-player --skill jumpfolk-player
 
-[Template and source](https://github.com/micahstone20/jumpfolk-player) · [All game downloads](https://jumpfolk-studio.newvideocreator.chatgpt.site/developers.html)
+[Template and source](https://github.com/micahstone20/jumpfolk-player) · [Developer tools](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build)
 
 ## Let a friend bring a character
 

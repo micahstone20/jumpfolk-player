@@ -2,6 +2,17 @@
 
 > Design an animated open source character. Export editable code, PNG art and sprite sheets, or share a CC0 release with its own remix page. The game designer controls the story, role, mechanics and allowed skills.
 
+## Quick start
+
+- [Embed a player picker](https://jumpfolk-studio.newvideocreator.chatgpt.site/#build) or [use one design](https://jumpfolk-studio.newvideocreator.chatgpt.site/#mine). [Download embed.js](https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js) for local hosting. No account or package manager needed.
+
+```html
+<script src="https://jumpfolk-studio.newvideocreator.chatgpt.site/embed.js" defer></script>
+<jumpfolk-player picker></jumpfolk-player>
+```
+
+Read .character and .active on load. Listen for characterchange and use event.detail.character and event.detail.active in the game loop. Optional allowed="dash shield" enables only matching skills. No powers are enabled by default. The host implements the actual moves. A script tag loads the adapter too.
+
 ## Source
 
 - [Share character source](https://jumpfolk-studio.newvideocreator.chatgpt.site/#source) has a private export and a separate opt-in CC0 release.
